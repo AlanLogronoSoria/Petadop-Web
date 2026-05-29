@@ -7,6 +7,8 @@ export default function ResetPasswordPage() {
   const navigate = useNavigate();
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
+  
+  // ¡ESTA ES LA LÍNEA CLAVE QUE CORRIGE LOS 5 ERRORES!
   const [status, setStatus] = useState<"form" | "loading" | "success" | "error">("form");
   const [message, setMessage] = useState("");
 
